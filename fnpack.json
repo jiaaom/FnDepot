@@ -105,6 +105,23 @@
               "size": 44504
             }
           }
+        },
+        "2.3.0": {
+          "changelog": "与 T6 前面板 2.3 一同发布，本身没有改动。",
+          "i18n": {
+            "en-US": {
+              "changelog": "Released together with T6 Front Panel 2.3; no changes of its own."
+            }
+          },
+          "updated_at": "2026-11-02T07:49:03+08:00",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/jiaaom/up6-linux-drivers/releases/download/v2.3/t6-drivers.fpk",
+              "sha256": "15ebd11591d37934f9bf9fa4e0f39a10c4c88071b0c535b8968f3bcaa762a739",
+              "size": 44513
+            }
+          }
         }
       }
     },
@@ -236,6 +253,23 @@
               "download_url": "https://github.com/jiaaom/up6-linux-drivers/releases/download/v2.2/t6-control.fpk",
               "sha256": "e1446cc00c273ad6fb3db98efd05fce671851144c2d5bb9cb4542039f3d2c365",
               "size": 2620573
+            }
+          }
+        },
+        "2.3.0": {
+          "changelog": "连上 Wi-Fi 却卡在登录页（酒店、咖啡馆）或无法上网时，Wi-Fi 灯会变黄；以前一直是蓝色。为此会打开 NetworkManager 的 connectivity check（每分钟访问一次 Apple 的测试页），已有自己设置的就保持不动。",
+          "i18n": {
+            "en-US": {
+              "changelog": "The Wi-Fi light turns yellow when the network is connected but stuck behind a sign-in page (hotels, cafés) or has no internet; before, it stayed blue. For this the package turns on NetworkManager's connectivity check (Apple's test page, once a minute), unless you have set up your own."
+            }
+          },
+          "updated_at": "2026-11-02T07:49:03+08:00",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/jiaaom/up6-linux-drivers/releases/download/v2.3/t6-control.fpk",
+              "sha256": "5f6b93401545312a86f9bb1d143443c75d17494c09a201de174ad5bc65aff9d0",
+              "size": 2621291
             }
           }
         }
@@ -485,6 +519,23 @@
               "download_url": "https://github.com/jiaaom/up6-linux-drivers/releases/download/v2.2/t6-panel.fpk",
               "sha256": "9f090c561568b010ced8dfc7625a669376afe1d1938d1cc03cdfe289012bb11e",
               "size": 136944372
+            }
+          }
+        },
+        "2.3.0": {
+          "changelog": "Wi-Fi 或有线连上了却需要登录或无法上网时，状态栏图标上会有标记，连接页显示「需要登录」或「无法上网」，并可「重新检查」。「打开登录页」会在面板上全屏打开 Wi-Fi 网络的登录页（始终走 Wi-Fi，可以用面板键盘输入），能上网后自动关闭。一键确认的 Cisco Meraki 登录页（酒店、会场常见）每次出现都会自动确认；Wi-Fi 页的「自动确认登录页」可以按网络关掉。连接 › 有线 › 「分享网络给这个网口」让没有 Wi-Fi 的设备通过 NAS 上网（用 USB 网卡；fnOS 自带的网口不行），重启后自动关闭。修复：开机时如果面板有一部分没加载成功，会一直占满一个 CPU 核心、那个标签页也打不开；现在会自动重新加载。需要 T6 控制中心 2.3。",
+          "i18n": {
+            "en-US": {
+              "changelog": "Shows when Wi-Fi or Ethernet is connected but needs a sign-in page or has no internet: a mark on its status-bar icon, \"Sign-in needed\" or \"No internet\" on the Network page, and Check again. Open sign-in page shows the Wi-Fi network's sign-in page full screen on the panel (always over Wi-Fi, with the panel's keyboard) and closes by itself once the internet is reachable. A one-tap Cisco Meraki sign-in page (common in hotels and venues) is accepted by itself whenever it comes back; Wi-Fi › Accept sign-in page by itself turns that off per network. Network › Ethernet › Share the internet on this port lets a device without Wi-Fi get online through the NAS (a USB Ethernet adapter; not fnOS's built-in port); it turns itself off at a restart. Fixed: if part of the panel failed to load at boot, it kept one CPU core busy and that tab never opened; it now reloads itself. Needs T6 Control 2.3."
+            }
+          },
+          "updated_at": "2026-11-02T07:49:03+08:00",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/jiaaom/up6-linux-drivers/releases/download/v2.3/t6-panel.fpk",
+              "sha256": "1085cba603d381ac51e7e535301820105cf729fa395301d56d16acadc8f2a62e",
+              "size": 137045780
             }
           }
         }
