@@ -350,6 +350,23 @@
               "size": 48986
             }
           }
+        },
+        "1.2.0": {
+          "changelog": "触摸屏现在会作用在它自己的显示器上：在带内置触摸屏的机器上再接一台外置触摸显示器时，触控不会再落到内置屏上。新的 appliance-touch 服务会自动把每块触摸屏和它的显示器配对；触摸屏和显示器一起接上时会记住这次配对（按 USB 序列号和显示器 EDID 识别），重启或换接口后仍然有效。应用也可以在 clients.d 里用新的 [touchscreen] 段声明自己的触摸屏。",
+          "i18n": {
+            "en-US": {
+              "changelog": "Touchscreens now act on their own display: an external touch monitor next to a built-in touch panel no longer steers the built-in screen. A new service, appliance-touch, pairs each touchscreen with its display by itself, and remembers the pairing (by USB serial and the monitor's EDID) when both were plugged in together, so it survives reboots and a change of port. Apps can declare their touchscreen with a new [touchscreen] section in clients.d."
+            }
+          },
+          "updated_at": "2026-11-22T07:08:29+08:00",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/jiaaom/appliance-compositor/releases/download/v1.2.0/appliance-compositor.fpk",
+              "sha256": "54149464bc4fe007099388e4f49bb2ae55a54946691caf1944ab8b491327fcb7",
+              "size": 57969
+            }
+          }
         }
       }
     },
@@ -536,6 +553,23 @@
               "download_url": "https://github.com/jiaaom/up6-linux-drivers/releases/download/v2.3/t6-panel.fpk",
               "sha256": "1085cba603d381ac51e7e535301820105cf729fa395301d56d16acadc8f2a62e",
               "size": 137045780
+            }
+          }
+        },
+        "2.3.1": {
+          "changelog": "前面板会向 Appliance Compositor 声明自己的内置触摸屏，因此旁边再接一台外置触摸显示器时，它的触控会作用在它自己的屏幕上，不会再控制前面板。外置触摸显示器需要 Appliance Compositor 1.2.0 或更新版本；旧版本下前面板照常工作。",
+          "i18n": {
+            "en-US": {
+              "changelog": "The panel declares its built-in touchscreen to Appliance Compositor, so a touch monitor plugged in next to it works on its own screen instead of steering the front panel. The external monitor needs Appliance Compositor 1.2.0 or newer; with older versions the panel works as before."
+            }
+          },
+          "updated_at": "2026-11-22T07:08:49+08:00",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/jiaaom/up6-linux-drivers/releases/download/v2.3.1/t6-panel.fpk",
+              "sha256": "005e1b24a09c4397baaa3beb681bb0f177887f77a2038aff985f4f572f7ad205",
+              "size": 137044311
             }
           }
         }
