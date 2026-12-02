@@ -572,6 +572,23 @@
               "size": 137044311
             }
           }
+        },
+        "2.3.2": {
+          "changelog": "修复：重启后前面板有时会一直黑屏（背光亮着但没有画面）。原因是面板页面在网络还没准备好时加载，加载被中断后没有重试；现在会一直重试直到页面加载成功。",
+          "i18n": {
+            "en-US": {
+              "changelog": "Fixed: after a restart the front panel could stay black with its backlight on. When the panel's page was loaded while the network was still coming up, the load was cancelled and never tried again; it now retries until the page loads."
+            }
+          },
+          "updated_at": "2026-12-02T13:23:58+08:00",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/jiaaom/up6-linux-drivers/releases/download/v2.3.2/t6-panel.fpk",
+              "sha256": "93df44150f1dc54a73359846d9b589884a6d1a183e391ccab313c0d4671d3ac0",
+              "size": 137047268
+            }
+          }
         }
       }
     },
